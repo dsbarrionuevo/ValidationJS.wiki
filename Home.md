@@ -6,7 +6,7 @@ La instalación es muy sencilla. El ValidationJS es solo un archivo JavaScript p
 
 ### Información ###
 
-Puedes encontrar los tutorial [acá](https://github.com/dsbarrionuevo/ValidationJS/wiki/Tutorial)
+Puedes encontrar un tutorial [acá](https://github.com/dsbarrionuevo/ValidationJS/wiki/Tutorial)
 
 Puedes encontrar los ejemplos de uso [acá](https://github.com/dsbarrionuevo/ValidationJS/wiki/Ejemplos)
 
