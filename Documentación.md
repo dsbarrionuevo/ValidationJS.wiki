@@ -1,7 +1,6 @@
 <html>
     <head>
         <meta charset="utf-8">
-        <title>ValidatorJS Docs</title>
         <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
         <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css"/>
         <style>
