@@ -1,10 +1,11 @@
 # Bienvenido a la Wiki de ValidationJS #
 
-## Tutorial ##
+### Tutorial ###
 
 
-## Ejemplos de uso ##
+### Ejemplos de uso ###
 
 
-## Documentación ##
+### Documentación ###
 
+[Ir](https://github.com/dsbarrionuevo/ValidationJS/wiki/Documentaci%C3%B3n)
