@@ -1,1 +1,1 @@
-En construcción
+Puedes ver los ejemplos al descargar el proyecto, adentro de la carpeta "examples".
